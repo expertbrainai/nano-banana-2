@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nano Banana — Protección Invisible para iPhone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-brand">NANO BANANA</span>
+      <div class="loader-bar-track">
+        <div id="loader-bar"></div>
+      </div>
+      <span id="loader-percent">0%</span>
+    </div>
+  </div>
+
+  <!-- Ghost Nav -->
+  <header class="site-header" id="site-header">
+    <nav>
+      <span class="nav-logo">NANO BANANA</span>
+      <div class="nav-links">
+        <a href="#contacto">Comprar</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Standalone -->
+  <section class="hero-standalone" id="hero">
+    <div class="hero-content">
+      <span class="section-label">001 / Protección Invisible</span>
+      <h1 class="hero-heading">
+        <span>Tu</span> <span>iPhone</span> <span>merece</span> <span>más</span>
+      </h1>
+      <p class="hero-tagline">Nanotecnología de protección invisible</p>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <svg width="16" height="24" viewBox="0 0 16 24" fill="none">
+        <path d="M8 4L8 20M8 20L2 14M8 20L14 14" stroke="#111111" stroke-width="1"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Canvas -->
+  <div class="canvas-wrap" id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- Dark Overlay -->
+  <div id="dark-overlay"></div>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap" id="marquee" data-scroll-speed="-30">
+    <div class="marquee-text">PROTECCIÓN — NANOTECNOLOGÍA — DISEÑO — INVISIBLE — PREMIUM —&nbsp;</div>
+  </div>
+
+  <!-- Scroll Container -->
+  <div id="scroll-container">
+
+    <!-- Section 1: Deconstrucción -->
+    <section class="scroll-section section-content align-left"
+             data-enter="3" data-leave="18" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">002 / Deconstrucción</span>
+        <h2 class="section-heading">Conoce cada capa<br>de tu iPhone.</h2>
+        <p class="section-body">Primero desmontamos. Entendemos cada componente, cada superficie, cada vulnerabilidad.</p>
+      </div>
+    </section>
+
+    <!-- Section 2: El Problema -->
+    <section class="scroll-section section-content align-right"
+             data-enter="20" data-leave="35" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">003 / El Problema</span>
+        <h2 class="section-heading">Frágil<br>por diseño.</h2>
+        <p class="section-body">El vidrio más avanzado sigue siendo vidrio. Un segundo de descuido y todo cambia.</p>
+      </div>
+    </section>
+
+    <!-- Section 3: Stats -->
+    <section class="scroll-section section-stats"
+             data-enter="38" data-leave="52" data-animation="stagger-up">
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-value="9" data-decimals="0">0</span>
+          <span class="stat-suffix">H</span>
+          <span class="stat-label">Dureza superficial</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="0.1" data-decimals="1">0</span>
+          <span class="stat-suffix">mm</span>
+          <span class="stat-label">Grosor imperceptible</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="99.9" data-decimals="1">0</span>
+          <span class="stat-suffix">%</span>
+          <span class="stat-label">Transparencia óptica</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: La Solución -->
+    <section class="scroll-section section-content align-left"
+             data-enter="54" data-leave="68" data-animation="clip-reveal">
+      <div class="section-inner">
+        <span class="section-label">004 / Nano Banana</span>
+        <h2 class="section-heading">Reconstruido con<br>protección invisible.</h2>
+        <p class="section-body">Nuestra nano-capa se fusiona con cada superficie. No la ves. No la sientes. Pero está ahí.</p>
+      </div>
+    </section>
+
+    <!-- Section 5: Tecnología -->
+    <section class="scroll-section section-content align-right"
+             data-enter="70" data-leave="82" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">005 / Tecnología</span>
+        <h2 class="section-heading">Ingeniería a<br>escala molecular.</h2>
+        <p class="section-body">Partículas de cerámica de 20 nanómetros que llenan cada microporo del vidrio.</p>
+      </div>
+    </section>
+
+    <!-- Section 6: Beneficios -->
+    <section class="scroll-section section-content align-left"
+             data-enter="82" data-leave="92" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">006 / Beneficios</span>
+        <h2 class="section-heading">Lo que ganas.</h2>
+        <ul class="benefit-list">
+          <li>Anti-rayaduras</li>
+          <li>Anti-huellas</li>
+          <li>Hidrofóbico</li>
+          <li>Oleofóbico</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="scroll-section section-cta"
+             data-enter="92" data-leave="100" data-animation="scale-up" data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">007 / Tuyo</span>
+        <h2 class="section-heading">Protege lo<br>extraordinario.</h2>
+        <a href="#contacto" class="cta-button">Comprar ahora — €29.99</a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contacto">
+    <div class="contact-inner">
+      <span class="section-label">Contacto</span>
+      <h2 class="contact-heading">¿Preguntas?</h2>
+      <p class="contact-body">Escríbenos y te respondemos en menos de 24 horas.</p>
+      <a href="mailto:info@nanobanana.com" class="cta-button">Escribir ahora</a>
+      <div class="contact-details">
+        <span>info@nanobanana.com</span>
+        <span>+34 612 345 678</span>
+      </div>
+    </div>
+    <footer class="site-footer">
+      <span>&copy; 2026 Nano Banana. Todos los derechos reservados.</span>
+    </footer>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
